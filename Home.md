@@ -1,1 +1,3 @@
 ![](https://github.com/petrokvitka/WiNNie/blob/master/logo/winnie_logo_white_name.png)
+
+Weighted motif enrichment analysis is an improved method of finding the enriched motifs within one set of genomic regions. Better results are obtained due to using two conditions which are needed to be compared. The input conditions should be bigWig files containing scores of protein binding sites or any other type of scores. 
